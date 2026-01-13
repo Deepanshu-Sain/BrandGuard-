@@ -1,0 +1,59 @@
+{
+  "brandName": "Acme Corporation",
+  "colors": {
+    "allowed": [
+      "#0066CC",
+      "#00AA44",
+      "#FF6600",
+      "#FFFFFF",
+      "#000000",
+      "#333333",
+      "#666666",
+      "#999999",
+      "#CCCCCC",
+      "#F5F5F5"
+    ],
+    "forbidden": [
+      "#FF0000",
+      "#FF00FF",
+      "#00FFFF",
+      "#FFFF00",
+      "#FF1493",
+      "#8B0000"
+    ],
+    "primary": "#0066CC"
+  },
+  "fonts": {
+    "allowed": [
+      "Helvetica Neue",
+      "Arial",
+      "Roboto",
+      "Open Sans",
+      "Lato",
+      "Montserrat"
+    ],
+    "forbidden": [
+      "Comic Sans MS",
+      "Papyrus",
+      "Times New Roman",
+      "Courier New",
+      "Impact"
+    ],
+    "primary": "Helvetica Neue"
+  },
+  "contrast": {
+    "text": 4.5,
+    "largeText": 3.0
+  },
+  "bannedWords": [
+    "lorem",
+    "ipsum",
+    "test",
+    "placeholder",
+    "dummy",
+    "sample",
+    "example",
+    "temp",
+    "temporary"
+  ]
+}

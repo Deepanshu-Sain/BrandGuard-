@@ -1,0 +1,9 @@
+{
+  "manifestVersion": 1,
+  "name": "BrandGuard",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "permissions": ["document"],
+  "description": "Automated Design Governance + Pattern Generation Add-on for Adobe Express",
+  "author": "BrandGuard Team"
+}
